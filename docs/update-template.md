@@ -11,4 +11,4 @@
 {commit}
 ```
 6. PR：タイトル「{title}」／本文は上のコミットメッセージと同じ
-7. アップ後の確認（OKならマージ）：Files changed が表のファイルだけ／CRLFのまま／audio-test-results.json なし
+7. 統合結果の確認：記載のPRで Files changed が表のファイルだけか、対象のHTMLとJSの改行が維持されているか、audio-test-results.json が含まれないかを確認する。別の更新を依頼された場合は AGENTS.md のテスト・レビュー・マージ手順に従う。
